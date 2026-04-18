@@ -3,7 +3,7 @@ import requests
 import sys
 
 # Replace this with your Microsoft Teams webhook URL
-TEAMS_WEBHOOK_URL = "https://sasoffice365.webhook.office.com/webhookb2/53a38f27-e83e-4a0f-9885-038a491dd89e@b1c14d5c-3625-45b3-a430-9552373a0c2f/IncomingWebhook/d4bee147b12b45209280ff361547a14c/88df5be3-0b4c-4c4d-af93-8ab06ba40392/V2Z8e4DXXFvCcsH8H2umtJSrYmm_ES6x0cTZM2skZh8ew1"
+TEAMS_WEBHOOK_URL = "<your-teams-webhook-url>"
 
 # API Test suite with test case for Data validation
 TARGET_TESTCASES_BY_SUITE = {
